@@ -4,6 +4,8 @@
 
 ### DevOps Engineer · Moscow, Russia
 
+<img src="https://media.giphy.com/media/OIKT61NWgV9w58RyAi/giphy.gif" width="420" alt="DevOps engineer at work" />
+
 [![Telegram](https://img.shields.io/badge/Telegram-Darctorim-2CA5E0?logo=telegram&logoColor=white)](https://t.me/Darctorim)
 [![GitHub followers](https://img.shields.io/github/followers/DarcTorim?style=flat-square&label=Followers)](https://github.com/DarcTorim?tab=followers)
 [![Profile views](https://komarev.com/ghpvc/?username=DarcTorim&style=flat-square&color=brightgreen)](https://github.com/DarcTorim)
@@ -93,9 +95,11 @@ Collection of PowerShell scripts for monitoring host status and health metrics.
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=DarcTorim&show_icons=true&hide_border=true&rank_icon=github)
+<img src="https://github-readme-stats-jade-eight.vercel.app/api?username=DarcTorim&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" />
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DarcTorim&layout=compact&hide_border=true)
+<img src="https://github-readme-stats-jade-eight.vercel.app/api/top-langs/?username=DarcTorim&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=DarcTorim&hide_border=true&theme=transparent" alt="GitHub streak" />
 
 </div>
 
