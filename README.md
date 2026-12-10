@@ -19,12 +19,13 @@
 I build and maintain the infrastructure that keeps things running — automation, monitoring, and the tooling around it.
 
 - 🛡️ **Self-hosted systems** — [mirage](https://github.com/DarcTorim/mirage): panel, agents and probes in a single Go binary
+- 🤖 **LLM tooling** — [free-llm-radar](https://github.com/DarcTorim/free-llm-radar): an agent that finds free LLM APIs and unifies them in one chat
 - 🔧 **Infrastructure as code** — PowerShell & Python automation for Windows and Linux hosts
 - 📊 **Observability** — system metrics, thresholds, alerting
 - 🌐 **Networking** — protocols, diagnostics, and traffic analysis
 - 🧪 **Background in QA** — I test what I build, and I build what I test
 
-Currently focused on **DevOps practices**: repeatability, monitoring, and taking the manual work out of operations.
+Currently focused on **DevOps practices** — repeatability, monitoring, taking the manual work out of operations — and on **applied AI tooling**.
 
 ---
 
@@ -32,7 +33,7 @@ Currently focused on **DevOps practices**: repeatability, monitoring, and taking
 
 <div align="center">
 
-[![Skills](https://skillicons.dev/icons?i=go,python,powershell,bash,linux,docker,react,git,githubactions,nginx,aws,vscode)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=go,nodejs,python,powershell,bash,linux,docker,react,git,githubactions,nginx,aws,vscode)](https://skillicons.dev)
 
 </div>
 
@@ -47,6 +48,15 @@ Currently focused on **DevOps practices**: repeatability, monitoring, and taking
 ### ⭐ [mirage](https://github.com/DarcTorim/mirage)
 Self-hosted DPI-circumvention system: admin panel, node agents and probes. One static Go binary with a built-in React panel.
 `Go` · `React` · `VLESS+Reality` · `sing-box` · `Docker`
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+### ⭐ [free-llm-radar](https://github.com/DarcTorim/free-llm-radar)
+Agent that discovers free LLM APIs on its own, health-checks them and offers one chat across every model — with rate-limit tracking and auto-failover. Zero dependencies.
+`Node.js` · `agents` · `LLM` · `Telegram` · `Docker`
 
 </td>
 </tr>
