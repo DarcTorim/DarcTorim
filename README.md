@@ -1,48 +1,108 @@
-###
-<div id="header" align="center">
-</div>
-<div id="text" align="center">
-  <h1> :wink: Hi, my name is Artyom. I am a Devops engineer </h1>
-  <p> This is where I post my work :face_with_spiral_eyes:</p>
-  <p> 🕶️ Contact email - korobchenko.artjom@yandex.ru</p>
-  <img src="https://komarev.com/ghpvc/?username=DarcTorim&style=flat-square&color=blue" alt=""/>
-</div>
-
-
 <div align="center">
-:hammer_and_wrench: Languages and Tools :
-  
-  <div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3" alt="CSS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" **alt="Git" width="40" height="40"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/62199a961a26c9c93743e991b9955c7f84ad31ca/icons/python/python-original-wordmark.svg" class="deleted asset" style="width="40" height="40"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/figma/figma-original.svg" height="40" width="40">
-  </div>
-  
+
+# Artem Korobchenko
+
+### DevOps Engineer · Moscow, Russia
+
+[![Telegram](https://img.shields.io/badge/Telegram-Darctorim-2CA5E0?logo=telegram&logoColor=white)](https://t.me/Darctorim)
+[![GitHub followers](https://img.shields.io/github/followers/DarcTorim?style=flat-square&label=Followers)](https://github.com/DarcTorim?tab=followers)
+[![Profile views](https://komarev.com/ghpvc/?username=DarcTorim&style=flat-square&color=brightgreen)](https://github.com/DarcTorim)
+
+</div>
 
 ---
 
- <div align="center">
-  <img src="https://media4.giphy.com/media/11c7UUfN4eoHF6/giphy.gif" width="500"/>
-  </div>
+## 👋 About me
 
-  
-  <h1>:man_technologist: About Me :</h1>
-  <div align="left">
-    
-  - I am a Devops engineer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> From Russia.
-  
-  - I'm rolling in software testing and customisation.
-  
-  - Studying network protocols.
-  
-  - Study of Frontend and Backend parts.
+I build and maintain the infrastructure that keeps things running — automation, monitoring, and the tooling around it.
 
-[![My Skills](https://skillicons.dev/icons?i=js,ts,python,html,css,git)](https://skillicons.dev)
-  </div>
-  
-  
-  
-  
+- 🔧 **Infrastructure as code** — PowerShell & Python automation for Windows and Linux hosts
+- 📊 **Observability** — system metrics, thresholds, alerting
+- 🌐 **Networking** — protocols, diagnostics, and traffic analysis
+- 🧪 **Background in QA** — I test what I build, and I build what I test
+
+Currently focused on **DevOps practices**: repeatability, monitoring, and taking the manual work out of operations.
+
+---
+
+## 🛠 Tech stack
+
+<div align="center">
+
+[![Skills](https://skillicons.dev/icons?i=python,powershell,bash,linux,docker,git,githubactions,nginx,aws,vscode,figma)](https://skillicons.dev)
+
+</div>
+
+---
+
+## 📌 Highlighted projects
+
+<table>
+<tr>
+<td width="50%">
+
+### [Reality-Crypto-Scanner-PRO](https://github.com/DarcTorim/Reality-Crypto-Scanner-PRO)
+High-speed multi-threaded subnet scanner that finds `.RU` domains suitable for Reality (VLESS/Xray) masking.
+`Python` · `asyncio` · `networking`
+
+</td>
+<td width="50%">
+
+### [Provider-Block-Tester](https://github.com/DarcTorim/Provider-Block-Tester)
+ISP block diagnostics — multi-layer checks (DNS, HTTP, TCP) that identify *how* and *why* a resource is blocked.
+`Python` · `DNS` · `diagnostics`
+
+</td>
+</tr>
+<tr>
+<td>
+
+### [RAM_Monitor](https://github.com/DarcTorim/RAM_Monitor)
+Lightweight Windows memory monitor with threshold alerts, dark Fluent-style UI, and modal warnings.
+`Python` · `Windows` · `monitoring`
+
+</td>
+<td>
+
+### [monitoring](https://github.com/DarcTorim/monitoring)
+Collection of PowerShell scripts for monitoring host status and health metrics.
+`PowerShell` · `Windows`
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>Older work (2023) — web & bots</b></summary>
+<br>
+
+| Project | Description |
+| --- | --- |
+| [Portfolio.github.io](https://github.com/DarcTorim/Portfolio.github.io) | Portfolio site — [live demo](https://darctorim.github.io/Portfolio.github.io/) |
+| [ColorRandomizer.github.io](https://github.com/DarcTorim/ColorRandomizer.github.io) | Random hex color generator — [live demo](https://darctorim.github.io/ColorRandomizer.github.io) |
+| [InvoTexnelogi.github.io](https://github.com/DarcTorim/InvoTexnelogi.github.io) | Responsive information site, hand-written HTML/CSS/JS layout |
+| [-Kinomonster.github.io](https://github.com/DarcTorim/-Kinomonster.github.io) | Mobile-first layout test with responsive version |
+| [TelegramWiki.bot.py](https://github.com/DarcTorim/TelegramWiki.bot.py) | Telegram bot that renders Wikipedia articles as screenshots |
+| [Hh.ru-job-search-code](https://github.com/DarcTorim/Hh.ru-job-search-code) | Browser snippet for automating responses on hh.ru |
+
+</details>
+
+---
+
+## 📈 GitHub stats
+
+<div align="center">
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=DarcTorim&show_icons=true&hide_border=true&rank_icon=github)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DarcTorim&layout=compact&hide_border=true)
+
+</div>
+
+---
+
+<div align="center">
+
+**Let's connect** — [![Telegram](https://img.shields.io/badge/Telegram-Darctorim-2CA5E0?logo=telegram&logoColor=white)](https://t.me/Darctorim) [![GitHub](https://img.shields.io/badge/GitHub-DarcTorim-181717?logo=github&logoColor=white)](https://github.com/DarcTorim)
+
+</div>
