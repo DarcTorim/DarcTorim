@@ -18,6 +18,7 @@
 
 I build and maintain the infrastructure that keeps things running — automation, monitoring, and the tooling around it.
 
+- 🛡️ **Self-hosted systems** — [mirage](https://github.com/DarcTorim/mirage): panel, agents and probes in a single Go binary
 - 🔧 **Infrastructure as code** — PowerShell & Python automation for Windows and Linux hosts
 - 📊 **Observability** — system metrics, thresholds, alerting
 - 🌐 **Networking** — protocols, diagnostics, and traffic analysis
@@ -31,7 +32,7 @@ Currently focused on **DevOps practices**: repeatability, monitoring, and taking
 
 <div align="center">
 
-[![Skills](https://skillicons.dev/icons?i=python,powershell,bash,linux,docker,git,githubactions,nginx,aws,vscode,figma)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=go,python,powershell,bash,linux,docker,react,git,githubactions,nginx,aws,vscode)](https://skillicons.dev)
 
 </div>
 
@@ -40,6 +41,15 @@ Currently focused on **DevOps practices**: repeatability, monitoring, and taking
 ## 📌 Highlighted projects
 
 <table>
+<tr>
+<td colspan="2">
+
+### ⭐ [mirage](https://github.com/DarcTorim/mirage)
+Self-hosted DPI-circumvention system: admin panel, node agents and probes. One static Go binary with a built-in React panel.
+`Go` · `React` · `VLESS+Reality` · `sing-box` · `Docker`
+
+</td>
+</tr>
 <tr>
 <td width="50%">
 
